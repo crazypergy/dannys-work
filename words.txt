@@ -1,0 +1,696 @@
+Baa baa, The sound a sheep makes.
+Meow, The sound a cat makes.
+Uh oh, What you say when something goes wrong or you make a mistake.
+Choo choo, The sound a train makes.
+Moo, The sound a cow makes.
+Vroom, The sound a car or truck makes when it goes fast.
+Cockadoodledoo, The sound a rooster makes in the morning.
+Ouch, What you say when something hurts.
+Woof woof, The sound a dog makes.
+Grrr, The sound an angry animal makes, like a dog or lion.
+Quack quack, The sound a duck makes.
+Yum yum, What you say when food tastes really good.
+Alligator, A long green animal with a big mouth and lots of teeth that lives in water.
+Duck, A bird that swims and says quack.
+Penguin, A black and white bird that lives in cold places and can't fly but can swim.
+Animal, A living creature that is not a plant or person.
+Elephant, A very big gray animal with a long trunk and big ears.
+Pig, A pink farm animal that says oink and likes mud.
+Ant, A tiny bug that lives in groups and works hard.
+Fish, An animal that lives in water and swims with fins.
+Pony, A small horse.
+Bear, A big furry animal that can be brown, black, or white.
+Frog, A small green animal that hops and says ribbit.
+Puppy, A baby dog.
+Bee, A small flying bug that makes honey and can sting.
+Giraffe, A tall animal with a very long neck and spots.
+Rooster, A male chicken that says cockadoodledoo.
+Bird, An animal with feathers and wings that can usually fly.
+Goose, A big bird that lives near water and says honk.
+Sheep, A farm animal with soft wool that says baa.
+Bug, A small insect or creepy-crawly.
+Hen, A female chicken that lays eggs.
+Squirrel, A small furry animal with a bushy tail that climbs trees and eats nuts.
+Bunny, A soft rabbit with long ears.
+Horse, A big animal you can ride that says neigh.
+Teddy bear, A soft stuffed toy bear.
+Butterfly, A pretty insect with colorful wings that flies.
+Kitty, A baby cat or a word for a cat.
+Tiger, A big orange and black striped wild cat.
+Cat, A soft furry pet that says meow.
+Lamb, A baby sheep.
+Turkey, A big bird people eat at Thanksgiving.
+Chicken, A farm bird that lays eggs and says cluck.
+Lion, A big wild cat that is the king of the jungle and roars.
+Turtle, An animal with a hard shell that moves slowly.
+Cow, A farm animal that gives milk and says moo.
+Monkey, An animal that swings in trees and likes bananas.
+Wolf, A wild animal that looks like a dog and howls.
+Deer, An animal with antlers that lives in the woods.
+Moose, A very big animal with large antlers.
+Zebra, An animal that looks like a horse with black and white stripes.
+Dog, A furry pet that says woof and is a friend to people.
+Mouse, A tiny animal with a long tail that squeaks.
+Donkey, An animal that looks a bit like a horse and says hee-haw.
+Owl, A bird that stays awake at night and says whoo.
+Airplane, A big machine that flies in the sky and takes people places.
+Firetruck, A big red truck that firefighters use to put out fires.
+Tractor, A big farm machine that pulls things.
+Bicycle, A vehicle with two wheels that you pedal.
+Helicopter, A flying machine with spinning blades on top.
+Train, A long vehicle that runs on tracks and says choo choo.
+Boat, Something that floats on water and carries people.
+Motorcycle, A vehicle with two wheels that goes fast with a motor.
+Tricycle, A bike with three wheels for little kids.
+Bus, A big vehicle that carries many people.
+Sled, Something you sit on to slide down a snowy hill.
+Truck, A big vehicle that carries heavy things.
+Car, A vehicle with four wheels that people drive.
+Stroller, A chair on wheels for pushing a baby.
+Ball, A round toy you can throw, kick, or catch.
+Crayon, A colorful stick for drawing and coloring.
+Play dough, Soft colorful clay you can shape with your hands.
+Balloon, A rubber bag you blow up with air that floats.
+Doll, A toy that looks like a person or baby.
+Present, A gift you give or get for a special day.
+Bat, A stick used to hit a ball in games.
+Game, Something fun you play with rules.
+Puzzle, A picture made of pieces you put together.
+Block, A square toy you can stack to build things.
+Glue, Sticky stuff that holds things together.
+Story, Words that tell about something that happened or is made up.
+Book, Pages with words and pictures that you read.
+Paint, Colored liquid you use to make pictures.
+Toy, Something fun to play with.
+Bubbles, Round balls of soap that float in the air.
+Pen, A tool for writing with ink.
+Chalk, A stick for writing on a blackboard or sidewalk.
+Pencil, A tool for writing or drawing that you can erase.
+Apple, A round fruit that can be red, green, or yellow.
+Food, Things we eat to grow big and strong.
+Pizza, A round flat food with sauce, cheese, and toppings.
+Applesauce, Soft mashed apples that are sweet.
+French fries, Long thin pieces of potato that are fried and salty.
+Popcorn, White fluffy bits that come from heating corn kernels.
+Banana, A long yellow fruit that is soft inside.
+Grapes, Small round fruits that grow in bunches and can be green or purple.
+Popsicle, Frozen juice on a stick that is cold and sweet.
+Beans, Small seeds that are good to eat.
+Green beans, Long green vegetables that grow on plants.
+Potato, A brown vegetable that grows underground.
+Bread, Soft food made from flour that we use for sandwiches.
+Gum, A chewy candy you don't swallow.
+Potato chip, A thin crispy slice of potato that is salty.
+Butter, Soft yellow food we spread on bread.
+Hamburger, A cooked meat patty in a bun.
+Pretzel, A salty baked snack shaped like a twist.
+Cake, A sweet baked treat for birthdays and parties.
+Ice, Frozen water that is cold and hard.
+Pudding, A soft sweet dessert.
+Candy, Sweet treats like chocolate or lollipops.
+Ice cream, A cold sweet treat that comes in many flavors.
+Pumpkin, A big orange vegetable used for pie and Halloween.
+Carrots, Long orange vegetables that rabbits like.
+Jello, A wobbly colorful dessert.
+Raisin, A dried grape that is sweet and chewy.
+Cereal, Food you eat with milk for breakfast.
+Jelly, Sweet fruit spread for bread.
+Salt, Tiny white grains that make food taste better.
+Cheerios, Round cereal pieces that look like little O's.
+Juice, A drink made from fruit.
+Sandwich, Food between two pieces of bread.
+Cheese, A food made from milk that can be yellow or white.
+Lollipop, Hard candy on a stick.
+Sauce, A liquid that adds flavor to food.
+Chicken, Meat that comes from a chicken.
+Meat, Food that comes from animals.
+Soda pop, A bubbly sweet drink.
+Chocolate, A sweet brown treat made from cocoa.
+Melon, A big sweet fruit with lots of juice.
+Soup, A warm liquid food with pieces of vegetables or meat.
+Coffee, A hot brown drink that grown-ups like.
+Milk, A white drink that comes from cows.
+Spaghetti, Long thin noodles.
+Coke, A dark bubbly soda drink.
+Muffin, A small round cake-like bread.
+Strawberry, A red sweet fruit with tiny seeds on the outside.
+Cookie, A small sweet baked treat.
+Noodles, Long thin strips of pasta.
+Toast, Bread that has been cooked until it is brown and crispy.
+Corn, Yellow vegetables that grow on a cob.
+Nuts, Hard seeds from trees that you can eat.
+Tuna, A type of fish that people eat.
+Cracker, A thin crispy snack.
+Orange, A round orange fruit that is juicy and sweet.
+Vanilla, A sweet flavor that tastes like ice cream.
+Donut, A round sweet fried treat with a hole in the middle.
+Pancake, A flat round breakfast food cooked on a pan.
+Vitamins, Pills or foods that help your body stay healthy.
+Drink, Something you put in your mouth to swallow, like water or juice.
+Peanut butter, A soft spread made from peanuts.
+Water, Clear liquid we drink every day.
+Egg, A food that comes from chickens and can be cooked many ways.
+Peas, Small green round vegetables.
+Yogurt, A creamy food made from milk that can be sweet.
+Fish, An animal that lives in water, or the meat from it.
+Pickle, A cucumber that has been kept in salty water and tastes sour.
+Shake, A thick cold drink made with milk and ice cream.
+Beads, Small round things you can string together to make jewelry.
+Jacket, A short coat you wear to stay warm.
+Slipper, Soft shoes you wear inside the house.
+Belt, A strip that holds up your pants.
+Jeans, Pants made of strong blue cloth.
+Sneaker, Soft shoes good for running and playing.
+Bib, A cloth that protects your clothes when you eat.
+Mittens, Warm covers for your hands with no separate fingers.
+Snowsuit, A warm outfit for playing in the snow.
+Boots, Strong shoes that cover your ankles, good for rain or snow.
+Necklace, Jewelry that goes around your neck.
+Sock, Soft cloth that covers your feet inside shoes.
+Button, A small round thing that holds clothes closed.
+Pajamas, Soft clothes you wear for sleeping.
+Sweater, A warm top made of soft yarn.
+Coat, A heavy outer piece of clothing for cold weather.
+Pants, Clothes that cover your legs.
+Tights, Stretchy clothes that cover your legs and feet.
+Diaper, Soft pants that babies wear.
+Scarf, A long piece of cloth you wrap around your neck to stay warm.
+Underpants, Clothes you wear under your pants.
+Dress, A piece of clothing for girls that covers the body.
+Shirt, Clothes you wear on the top half of your body.
+Zipper, A thing with teeth that opens and closes clothes.
+Gloves, Covers for your hands with separate fingers.
+Shoe, Something you wear on your feet to protect them.
+Hat, Something you wear on your head.
+Shorts, Pants that only cover part of your legs.
+Ankle, The part of your leg just above your foot.
+Finger, One of the five long parts on your hand.
+Owie, A word for a hurt place on your body.
+Boo boo, Another word for a small hurt or scrape.
+Arm, The part of your body from your shoulder to your hand.
+Foot, The part at the end of your leg that you stand on.
+Penis, The body part boys use to go pee.
+Belly button, The little round mark in the middle of your tummy.
+Hair, The soft strands that grow on your head.
+Shoulder, The part of your body where your arm joins your body.
+Buttocks, The soft part you sit on.
+Bottom, Another word for the part you sit on.
+Hand, The part at the end of your arm with fingers.
+Toe, One of the five parts on the end of your foot.
+Cheek, The soft part of your face under your eyes.
+Head, The top part of your body that holds your brain and face.
+Tongue, The soft pink part inside your mouth that helps you taste and talk.
+Chin, The bottom part of your face under your mouth.
+Knee, The middle part of your leg that bends.
+Tooth, The hard white things in your mouth used for biting and chewing.
+Ear, The part on the side of your head that you hear with.
+Leg, The long part of your body you use to walk and stand.
+Tummy, The soft middle part of your body where food goes.
+Eye, The part of your face you see with.
+Lips, The soft edges of your mouth.
+Vagina, The body part girls use to go pee.
+Face, The front part of your head with eyes, nose, and mouth.
+Mouth, The opening on your face you use to eat and talk.
+Back, The part of your body behind you.
+Feet, The two parts at the end of your legs.
+Nose, The part in the middle of your face that you smell with.
+TV, A screen that shows pictures and sounds for watching shows.
+Door, The part of a wall that opens and closes so you can go in or out.
+Refrigerator, A cold box that keeps food fresh.
+Basement, The room under the main floor of a house.
+Drawer, A box that slides in and out to hold things.
+Rocking chair, A chair that moves back and forth.
+Bathroom, The room with a toilet, sink, and often a bathtub.
+Dryer, A machine that dries wet clothes.
+Room, A space inside a building with walls.
+Bathtub, A big container you fill with water to take a bath.
+Garage, A place to park cars.
+Shower, A place where water sprays down so you can wash.
+Bed, A soft place where you sleep.
+High chair, A tall chair for babies and toddlers to sit in while eating.
+Sink, A bowl with a faucet for washing hands or dishes.
+Bedroom, The room where you sleep.
+Kitchen, The room where food is cooked.
+Sofa, A long soft seat for more than one person.
+Bench, A long seat for sitting.
+Living room, The main room in a house where people sit and relax.
+Stairs, Steps that take you up or down.
+Chair, A seat with a back for one person.
+Oven, A hot box for baking food.
+Stove, A place with burners for cooking food in pans.
+Closet, A small room or space for hanging clothes.
+Play pen, A safe enclosed space for a baby to play.
+Table, A flat surface with legs where you put things or eat.
+Couch, Another word for a sofa.
+Porch, An outdoor area at the front or back of a house.
+Washing machine, A machine that cleans clothes.
+Crib, A bed with high sides for a baby.
+Potty, A small toilet for little kids who are learning.
+Window, An opening in a wall with glass that lets light in.
+Basket, A container for holding or carrying things.
+Glasses, Special lenses you wear on your face to see better, or drinking cups.
+Plate, A flat dish you put food on.
+Blanket, A soft cover that keeps you warm.
+Hammer, A tool with a heavy head for hitting nails.
+Purse, A bag for carrying money and small things.
+Bottle, A container for holding liquids, or a baby’s milk bottle.
+Jar, A glass container with a lid for holding food.
+Radio, A machine that plays music and voices from the air.
+Bowl, A deep round dish for food like cereal or soup.
+Keys, Metal things that open locks on doors or cars.
+Scissors, A tool with two blades for cutting paper.
+Box, A container with four sides and a top or bottom.
+Knife, A tool with a sharp edge for cutting food.
+Soap, Something you use with water to wash and clean.
+Broom, A long tool with bristles for sweeping the floor.
+Lamp, A light you turn on in a room.
+Spoon, A tool with a round end for eating soft food.
+Brush, A tool with bristles for cleaning or brushing hair.
+Light, Something that shines and helps you see in the dark.
+Tape, Sticky paper used to hold things together.
+Bucket, A container with a handle for carrying water or things.
+Medicine, Something you take when you are sick to feel better.
+Telephone, A machine you use to talk to people far away.
+Camera, A machine that takes pictures.
+Money, Coins and bills used to buy things.
+Tissue, Soft paper for blowing your nose.
+Kleenex, Another name for soft tissues.
+Can, A metal container that holds food or drink.
+Mop, A tool for cleaning floors with water.
+Toothbrush, A small brush for cleaning your teeth.
+Clock, A machine that shows what time it is.
+Nail, A thin metal spike you hammer into wood.
+Towel, A soft cloth for drying your body or hands.
+Comb, A tool with teeth for making hair neat.
+Napkin, A piece of paper or cloth for wiping your mouth.
+Trash, Things you throw away because you don’t need them.
+Cup, A small container for drinking.
+Paper, Thin sheets for writing, drawing, or wrapping.
+Tray, A flat board for carrying food or dishes.
+Dish, A plate or bowl for food.
+Penny, A small copper coin worth one cent.
+Vacuum, A machine that sucks up dirt from floors.
+Fork, A tool with points for picking up food.
+Picture, A drawing or photo that shows something.
+Walker, A frame that helps little kids or older people walk.
+Garbage, Another word for trash.
+Pillow, A soft cushion for your head when you sleep.
+Watch, A small clock you wear on your wrist.
+Glass, A hard clear material, or a cup made of it.
+Plant, A living green thing that grows in dirt and needs water and sun.
+Backyard, The outdoor space behind a house.
+Lawn mower, A machine that cuts grass.
+Snow, Soft white frozen water that falls from the sky in winter.
+Beach, A sandy place next to the ocean.
+Moon, The big bright circle you see in the night sky.
+Snowman, A figure made of snow that looks like a person.
+Camping, Sleeping outside in a tent for fun.
+Movie, A long story shown on a big screen or TV.
+Sprinkler, A thing that sprays water on the grass.
+Church, A building where people go to pray and sing.
+Outside, Not inside a building; in the open air.
+Star, A tiny bright light in the night sky.
+Circus, A fun show with animals, clowns, and acrobats.
+Park, A green outdoor place for playing.
+Stick, A thin piece of wood.
+Cloud, Soft white or gray shapes that float in the sky.
+Party, A fun gathering with friends for a special reason.
+Stone, A hard piece of rock.
+Country, Land outside of cities with farms and open space.
+Picnic, A meal you eat outside on a blanket.
+Store, A place where you buy things.
+Downtown, The busy center of a city.
+Playground, A place with swings, slides, and toys for kids.
+Street, A road in a town or city for cars and people.
+Farm, A place with animals and fields where food is grown.
+Pool, A place filled with water for swimming.
+Sun, The big bright star that gives us light and warmth in the day.
+Flag, A piece of cloth with colors and shapes that stands for a country or group.
+Rain, Water that falls from clouds in the sky.
+Swing, A seat that hangs and moves back and forth.
+Flower, A pretty colorful part of a plant.
+Rock, A hard piece of stone from the ground.
+Tree, A tall plant with a trunk, branches, and leaves.
+Garden, A place where people grow flowers or vegetables.
+Roof, The top covering of a house or building.
+Water, Clear liquid we drink and that fills lakes and rivers.
+Gas station, A place where cars get fuel.
+Sandbox, A box filled with sand for kids to play in.
+Wind, Moving air that you can feel on your face.
+Grass, The green plants that cover the ground in yards.
+School, A place where children go to learn.
+Woods, A place with many trees close together.
+Home, The place where you live with your family.
+Shovel, A tool with a flat blade for digging or moving snow.
+Work, What grown-ups do to earn money or get things done.
+Hose, A long tube that carries water for watering plants or washing.
+Sidewalk, A path next to the street for people to walk on.
+Yard, The outdoor space around a house.
+House, A building where people live.
+Sky, The big open space above the earth where clouds and the sun are.
+Zoo, A place where many different animals live and people can visit them.
+Ladder, A set of steps you climb to reach high places.
+Slide, A smooth slope you sit on and go down for fun.
+Aunt, Your parent’s sister or the wife of your uncle.
+Daddy, Another word for father.
+Mommy, Another word for mother.
+Baby, A very young child who cannot walk or talk much yet.
+Doctor, A person who helps sick or hurt people feel better.
+Nurse, A person who helps the doctor take care of people.
+Babysitter, A person who takes care of children when parents are away.
+Fireman, A person who puts out fires and helps in emergencies.
+People, More than one person.
+Friend, Someone you like and enjoy being with.
+Person, One human being.
+Boy, A male child.
+Girl, A female child.
+Brother, A boy who has the same parents as you.
+Grandma, Your mother’s or father’s mother.
+Police, People whose job is to keep everyone safe and follow rules.
+Child, A young person who is not grown up yet.
+Grandpa, Your mother’s or father’s father.
+Sister, A girl who has the same parents as you.
+Lady, A polite word for a woman.
+Teacher, A person who helps children learn at school.
+Clown, A person who wears funny clothes and makeup to make people laugh.
+Mailman, A person who brings letters and packages to houses.
+Uncle, Your parent’s brother or the husband of your aunt.
+Cowboy, A person who works with horses and cattle, often wearing a hat.
+Man, A grown-up male person.
+Bath, Washing your whole body in a tub of water.
+Hi, A friendly word you say when you see someone.
+Snack, A small amount of food between meals.
+Breakfast, The first meal of the day in the morning.
+Lunch, The meal you eat in the middle of the day.
+So big, A fun game where you stretch your arms wide.
+Bye, A word you say when you leave or someone leaves.
+Bye-bye, Another way to say goodbye.
+Nap, A short sleep during the day.
+Thank you, Words you say to show you are grateful.
+Call, Using the phone to talk to someone.
+Night night, Words you say when it is time to go to sleep.
+This little piggy, A finger or toe game with a rhyme.
+Dinner, The main meal of the day, usually in the evening.
+No, A word that means you do not want something or it is not allowed.
+Turn around, To spin your body so you face the other way.
+Don’t, A short way to say do not.
+Patty cake, A clapping game with a rhyme.
+Wait, To stay still until something happens.
+Give me five, A way to slap hands with someone for fun or to say good job.
+Peekaboo, A game where you hide your face and then show it again.
+Wanna, A short way to say want to.
+Want to, Words that mean you would like to do something.
+Go potty, To use the toilet.
+Please, A polite word you say when you ask for something.
+Yes, A word that means you agree or want something.
+Gonna get you, Words said in a fun chasing game.
+Shh, A sound that means be quiet.
+Shush, Another way to say be quiet.
+Hush, A gentle way to say be quiet.
+Hello, A friendly word you say when you meet someone.
+Shopping, Going to stores to buy things.
+Bite, To use your teeth to cut into something.
+Go, To move from one place to another.
+See, To look at something with your eyes.
+Blow, To push air out of your mouth.
+Hate, To really not like something.
+Shake, To move something quickly back and forth.
+Break, To make something come apart or stop working.
+Have, To own or hold something.
+Share, To let someone else use or have some of what you have.
+Bring, To take something with you to a place.
+Hear, To notice sounds with your ears.
+Show, To let someone see something.
+Build, To make something by putting pieces together.
+Help, To do something that makes another person’s job easier.
+Sing, To make music with your voice.
+Bump, To hit against something by accident.
+Hide, To go where no one can see you.
+Sit, To rest your bottom on a chair or the ground.
+Buy, To give money to get something.
+Hit, To strike something with your hand or an object.
+Skate, To move on wheels or ice with special shoes.
+Carry, To hold something and take it with you.
+Hold, To keep something in your hands.
+Sleep, To rest with your eyes closed and not be awake.
+Catch, To grab something that is moving, like a ball.
+Hug, To put your arms around someone to show love.
+Slide, To move smoothly down or across something.
+Chase, To run after someone or something.
+Hurry, To move or do something quickly.
+Smile, To make a happy face by turning up the corners of your mouth.
+Clap, To hit your hands together to make a sound.
+Jump, To push your body up into the air with your legs.
+Spill, To accidentally let liquid fall out of a container.
+Clean, To make something free of dirt.
+Kick, To hit something with your foot.
+Splash, To make water fly around by hitting it.
+Climb, To go up using your hands and feet.
+Kiss, To touch someone with your lips to show love.
+Stand, To be on your feet without sitting.
+Close, To shut something like a door or book.
+Knock, To hit a door so people know you are there.
+Stay, To remain in one place.
+Cook, To make food ready to eat by heating it.
+Lick, To touch something with your tongue.
+Stop, To not move or do something anymore.
+Cover, To put something over another thing.
+Like, To enjoy or feel good about something.
+Sweep, To clean the floor with a broom.
+Cry, To have tears come from your eyes when you are sad or hurt.
+Listen, To pay attention to sounds or words.
+Swim, To move through water using your arms and legs.
+Cut, To divide something with scissors or a knife.
+Look, To turn your eyes toward something.
+Swing, To move back and forth on a hanging seat.
+Dance, To move your body to music.
+Love, To care about someone or something very much.
+Take, To get something into your hands or possession.
+Draw, To make a picture with a pencil or crayon.
+Make, To create or build something.
+Talk, To say words to someone.
+Drink, To put liquid in your mouth and swallow it.
+Open, To move something so it is not closed.
+Taste, To notice the flavor of food with your tongue.
+Drive, To control a car or other vehicle.
+Paint, To put color on something with a brush.
+Tear, To pull something apart into pieces.
+Drop, To let something fall from your hands.
+Pick, To choose or take something up.
+Think, To use your mind to have ideas.
+Dry, To make something not wet anymore.
+Play, To do something fun.
+Throw, To send something through the air with your hand.
+Dump, To empty something out by tipping it.
+Pour, To make liquid flow from a container.
+Tickle, To touch someone lightly to make them laugh.
+Eat, To put food in your mouth, chew, and swallow.
+Pretend, To act like something is real when it is not.
+Touch, To put your hand on something.
+Fall, To go down to the ground by accident.
+Pull, To move something toward you.
+Wake, To stop sleeping and open your eyes.
+Feed, To give food to someone or an animal.
+Push, To move something away from you.
+Walk, To move by putting one foot in front of the other.
+Find, To discover something you were looking for.
+Put, To place something somewhere.
+Wash, To clean something with water and soap.
+Finish, To complete something or come to the end.
+Read, To look at words and understand them.
+Watch, To look at something carefully for a while.
+Fit, To be the right size for something.
+Ride, To sit on something that moves, like a bike or horse.
+Wipe, To clean or dry something by rubbing.
+Fix, To repair something that is broken.
+Rip, To tear something quickly.
+Wish, To hope for something you want.
+Get, To receive or obtain something.
+Run, To move very quickly with your legs.
+Work, To do a job or task.
+Give, To hand something to someone else.
+Say, To speak words.
+Write, To make letters or words with a pen or pencil.
+After, Later than something else.
+Morning, The early part of the day after night.
+Today, This day right now.
+Before, Earlier than something else.
+Night, The dark time when most people sleep.
+Tomorrow, The day after today.
+Day, The time when it is light outside.
+Now, At this moment.
+Tonight, This coming night.
+Later, At a time after now.
+Time, How we measure minutes, hours, and days.
+Yesterday, The day before today.
+All gone, When there is none left of something.
+Full, When something has no more room inside.
+Orange, The color of a pumpkin or carrot, or the fruit.
+Asleep, When someone is sleeping.
+Gentle, Soft and careful, not rough.
+Poor, Not having much money, or feeling sorry for someone.
+Awake, Not sleeping; with eyes open.
+Good, Something nice or that you like.
+Pretty, Nice to look at.
+Bad, Not good or not nice.
+Green, The color of grass and leaves.
+Quiet, Making little or no sound.
+Better, More good than before.
+Happy, Feeling joyful and glad.
+Red, The color of a strawberry or stop sign.
+Big, Large in size.
+Hard, Not soft; firm or difficult.
+Sad, Feeling unhappy.
+Black, The darkest color, like the night sky.
+Heavy, Hard to lift because it weighs a lot.
+Scared, Feeling afraid.
+Blue, The color of the sky on a clear day.
+High, Far up from the ground.
+Sick, Not feeling well.
+Broken, Not working or in pieces.
+Hot, Having a high temperature.
+Sleepy, Feeling like you want to sleep.
+Brown, The color of chocolate or dirt.
+Hungry, Wanting to eat food.
+Slow, Not fast; taking a long time.
+Careful, Paying attention so you don’t make a mistake or get hurt.
+Hurt, Feeling pain.
+Soft, Easy to press or touch gently.
+Clean, Free from dirt.
+Last, Coming after all the others.
+Sticky, Able to stick to things, like glue or honey.
+Cold, Having a low temperature.
+Little, Small in size.
+Stuck, Unable to move or get free.
+Cute, Sweet and nice to look at.
+Long, Measuring a great distance from end to end.
+Thirsty, Wanting a drink of water.
+Dark, Having little or no light.
+Loud, Making a lot of noise.
+Tiny, Very, very small.
+Dirty, Covered with dirt or not clean.
+Mad, Feeling angry.
+Tired, Feeling like you need to rest.
+Dry, Not wet.
+Naughty, Behaving in a way that is not good.
+Wet, Covered with water or liquid.
+Empty, Having nothing inside.
+New, Just made or not used before.
+White, The lightest color, like snow or milk.
+Fast, Moving quickly.
+Nice, Kind or pleasant.
+Windy, When the air is moving strongly.
+Fine, Okay or good enough.
+Noisy, Making a lot of sound.
+Yellow, The color of the sun or a banana.
+First, Coming before all the others.
+Old, Having been around for a long time.
+Yucky, Tasting or looking bad; not nice.
+I, The word you use when talking about yourself.
+My, Belonging to me.
+This, The one right here near me.
+He, A word for a boy or man.
+Myself, Me, and no one else.
+Those, The ones over there.
+Her, Belonging to a girl or woman.
+Our, Belonging to us.
+Us, Me and at least one other person.
+Hers, Belonging to her.
+She, A word for a girl or woman.
+We, Me and at least one other person.
+Him, A word for a boy or man when he is the object.
+That, The one over there.
+You, The person I am talking to.
+His, Belonging to him.
+Their, Belonging to them.
+Your, Belonging to you.
+It, A word for a thing or animal.
+Them, More than one person or thing.
+Yourself, You, and no one else.
+Me, The word for myself when someone does something to me.
+These, The ones right here.
+Mine, Belonging to me.
+They, More than one person or thing.
+How, A word used to ask in what way.
+Where, A word used to ask about a place.
+Why, A word used to ask the reason.
+What, A word used to ask about a thing.
+Which, A word used to ask about a choice.
+When, A word used to ask about time.
+Who, A word used to ask about a person.
+About, On the subject of something.
+Down, Toward a lower place.
+On, Resting on top of something.
+Above, Higher than something else.
+For, Meant to be given or used by someone.
+On top of, Resting on the highest part of something.
+Around, On all sides of something.
+Here, In this place.
+Out, Not inside; away from the inside.
+At, In a certain place or time.
+In, Inside of something.
+Over, Above or across something.
+Away, Not here; to another place.
+Inside, In the inner part of something.
+There, In that place.
+Back, Toward the rear, or returning.
+Into, Moving to the inside of something.
+To, In the direction of something.
+Behind, At the back of something.
+Next to, Beside or very close to something.
+Under, Below something.
+Beside, Next to something.
+Of, Belonging to or about something.
+Up, Toward a higher place.
+By, Near or next to something.
+Off, Not on something anymore.
+With, Together with someone or something.
+A, One of something.
+Each, Every single one.
+Other, Different from the one already mentioned.
+A lot, A large amount.
+Every, All of the ones in a group.
+Same, Not different; just like another.
+All, The whole amount or every one.
+More, A larger amount.
+Some, An amount that is not all.
+An, One of something (used before vowel sounds).
+Much, A large amount of something.
+The, A word used before a specific thing.
+Another, One more of the same kind.
+None, Not any; zero.
+Too, Also, or more than enough.
+Any, One or some, no matter which.
+Not, A word that makes the opposite meaning.
+Am, A form of the verb “to be” used with I.
+Does, A form of the verb “do” used with he, she, or it.
+Try, To make an effort to do something.
+Try to, To attempt to do something.
+Are, A form of the verb “to be” used with you, we, or they.
+Gonna, A short way to say going to.
+Going to, Planning to do something soon.
+Was, A past form of the verb “to be.”
+Be, To exist or to happen.
+Gotta, A short way to say got to or have to.
+Got to, Must or need to.
+Were, A past form of the verb “to be” for more than one.
+Can, To be able to do something.
+Hafta, A short way to say have to.
+Have to, Must do something.
+Will, A word that shows something is going to happen later.
+Could, Was able to, or might be able to.
+Is, A form of the verb “to be” used with he, she, or it.
+Would, A word used for polite requests or imagining.
+Did, The past form of do.
+Did ya, A short way to say did you.
+Lemme, A short way to say let me.
+Let me, Allow me to do something.
+Do, To perform an action.
+Need, To require something.
+Need to, Must do something because it is necessary.
+And, A word that joins two things together.
+But, A word that shows a difference or opposite idea.
+So, A word that shows a result.
+Because, A word that gives a reason.
+If, A word that shows a possibility.
+Then, A word that shows what comes next.
